@@ -1,0 +1,9 @@
+*.pkl
+*.keras
+*.h5
+*.csv
+*.xlsx
+__pycache__/
+.ipynb_checkpoints/
+venv/
+.env
